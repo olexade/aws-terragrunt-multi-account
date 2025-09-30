@@ -1,0 +1,23 @@
+.*.sw?
+.idea
+terragrunt.iml
+vendor
+.terraform
+.vscode
+*.tfstate
+*.tfstate.backup
+*.out
+.terragrunt-cache
+.terragrunt-cache/
+.terragrunt-cache/**
+
+# dependency lock file (we bake dependencies into ci image)
+.terraform.lock.hcl
+
+env_vars.txt
+
+# Python byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
